@@ -1,0 +1,70 @@
+{
+  "config": {
+    "in_channels": 12,
+    "channels": [
+      32,
+      64,
+      128
+    ],
+    "kernel_size": 7,
+    "strides": [
+      2,
+      2,
+      2
+    ],
+    "d_model": 128,
+    "nhead": 4,
+    "num_layers": 3,
+    "dim_feedforward": 256,
+    "dropout": 0.1,
+    "num_classes": 5,
+    "max_length": 1000
+  },
+  "total_parameters": 635334,
+  "trainable_parameters": 635334,
+  "parameters_by_component": {
+    "encoder": 236864,
+    "projection": 0,
+    "position": 0,
+    "embedding_dropout": 0,
+    "transformer": 397696,
+    "pool": 129,
+    "head": 645
+  },
+  "cost": {
+    "input": [
+      12,
+      1000
+    ],
+    "cnn_stages": [
+      {
+        "output_channels": 32,
+        "output_steps": 500,
+        "macs": 5120000
+      },
+      {
+        "output_channels": 64,
+        "output_steps": 250,
+        "macs": 11264000
+      },
+      {
+        "output_channels": 128,
+        "output_steps": 125,
+        "macs": 22528000
+      }
+    ],
+    "projection_macs": 0,
+    "transformer_per_layer": {
+      "qkv_and_output_projection_macs": 8192000,
+      "attention_qk_av_macs": 4000000,
+      "feedforward_macs": 8192000
+    },
+    "transformer_layers": 3,
+    "attention_pool_macs": 32000,
+    "head_macs": 640,
+    "total_macs_per_record": 100096640,
+    "approximate_flops_per_record": 200193280,
+    "exclusions": "Elementwise activations, normalization, softmax, dropout, bias, preprocessing; MAC=2 FLOPs",
+    "attention_score_elements_per_layer_per_record": 62500
+  }
+}

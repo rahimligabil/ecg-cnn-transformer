@@ -1,0 +1,25 @@
+{
+  "scope": "Retrospective evaluation at original best/last checkpoints; not original per-epoch logs",
+  "best": {
+    "epoch": 8,
+    "train": {
+      "bce": 0.3983650735392556,
+      "macro_auroc": 0.9573694245928823
+    },
+    "validation": {
+      "bce": 0.532483057979102,
+      "macro_auroc": 0.9257964312031748
+    }
+  },
+  "last": {
+    "epoch": 18,
+    "train": {
+      "bce": 0.17849056482719777,
+      "macro_auroc": 0.9915410908458113
+    },
+    "validation": {
+      "bce": 0.7890725414661859,
+      "macro_auroc": 0.9165063916732565
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "sex_coding": {
+    "0": "male",
+    "1": "female"
+  },
+  "recorded_sex_counts": {
+    "0": 11111,
+    "1": 10277
+  },
+  "age_missing": 0,
+  "age_deidentified_over_89_count": 285,
+  "age_median_at_most_89": 61.0,
+  "age_note": "Values above 89 are grouped as >89; large shifted ages are not literal ages.",
+  "duration_seconds": 10,
+  "sampling_hz": 100,
+  "leads": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "labels_per_record": {
+    "1": 16244,
+    "2": 4068,
+    "3": 919,
+    "4": 157
+  }
+}

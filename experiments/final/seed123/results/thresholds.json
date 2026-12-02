@@ -1,0 +1,21 @@
+{
+  "thresholds": [
+    0.571049153804779,
+    0.6397360563278198,
+    0.8505927920341492,
+    0.7772998809814453,
+    0.7654179930686951
+  ],
+  "classes": [
+    "NORM",
+    "MI",
+    "STTC",
+    "CD",
+    "HYP"
+  ],
+  "selection_split": "validation_fold_9",
+  "objective": "per-class maximum F1; lowest probability breaks ties",
+  "checkpoint_epoch": 14,
+  "checkpoint_sha256": "a6de15c1a8a3ca3608c0bd175c7609b3a72fba20780f19b2d24468d361d81725",
+  "preprocessing_fingerprint": "64d5d3f1450928fb8007645367332dd79970fd391869a18c199c9ed93e3935a6"
+}

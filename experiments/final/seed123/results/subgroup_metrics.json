@@ -1,0 +1,922 @@
+{
+  "sex_male_0": {
+    "records": 1110,
+    "positive_support": {
+      "NORM": 516,
+      "MI": 297,
+      "STTC": 229,
+      "CD": 266,
+      "HYP": 135
+    },
+    "min_positive_and_negative_support": 20,
+    "per_class": {
+      "NORM": {
+        "auroc": 0.9537232793046745,
+        "auprc": 0.9390199505938652,
+        "f1": 0.8796992481203008,
+        "precision": 0.8540145985401459,
+        "recall": 0.9069767441860465,
+        "sensitivity": 0.9069767441860465,
+        "specificity": 0.8653198653198653,
+        "support": 516,
+        "confusion_matrix": [
+          [
+            514,
+            80
+          ],
+          [
+            48,
+            468
+          ]
+        ],
+        "eligible": true
+      },
+      "MI": {
+        "auroc": 0.9335524163322442,
+        "auprc": 0.8521398461088443,
+        "f1": 0.7575757575757576,
+        "precision": 0.7575757575757576,
+        "recall": 0.7575757575757576,
+        "sensitivity": 0.7575757575757576,
+        "specificity": 0.9114391143911439,
+        "support": 297,
+        "confusion_matrix": [
+          [
+            741,
+            72
+          ],
+          [
+            72,
+            225
+          ]
+        ],
+        "eligible": true
+      },
+      "STTC": {
+        "auroc": 0.9471174578312656,
+        "auprc": 0.8235437159363925,
+        "f1": 0.7868131868131868,
+        "precision": 0.7920353982300885,
+        "recall": 0.7816593886462883,
+        "sensitivity": 0.7816593886462883,
+        "specificity": 0.9466515323496028,
+        "support": 229,
+        "confusion_matrix": [
+          [
+            834,
+            47
+          ],
+          [
+            50,
+            179
+          ]
+        ],
+        "eligible": true
+      },
+      "CD": {
+        "auroc": 0.9333887146776895,
+        "auprc": 0.8689437402941279,
+        "f1": 0.7664670658682635,
+        "precision": 0.8170212765957446,
+        "recall": 0.7218045112781954,
+        "sensitivity": 0.7218045112781954,
+        "specificity": 0.9490521327014217,
+        "support": 266,
+        "confusion_matrix": [
+          [
+            801,
+            43
+          ],
+          [
+            74,
+            192
+          ]
+        ],
+        "eligible": true
+      },
+      "HYP": {
+        "auroc": 0.9075745489078821,
+        "auprc": 0.6637849535377712,
+        "f1": 0.6341463414634146,
+        "precision": 0.5986842105263158,
+        "recall": 0.674074074074074,
+        "sensitivity": 0.674074074074074,
+        "specificity": 0.9374358974358974,
+        "support": 135,
+        "confusion_matrix": [
+          [
+            914,
+            61
+          ],
+          [
+            44,
+            91
+          ]
+        ],
+        "eligible": true
+      }
+    },
+    "eligible_classes": [
+      "NORM",
+      "MI",
+      "STTC",
+      "CD",
+      "HYP"
+    ],
+    "macro_auroc": 0.9350712834107512,
+    "macro_auprc": 0.8294864412942002,
+    "macro_f1": 0.7649403199681847
+  },
+  "sex_female_1": {
+    "records": 1048,
+    "positive_support": {
+      "NORM": 447,
+      "MI": 253,
+      "STTC": 292,
+      "CD": 230,
+      "HYP": 127
+    },
+    "min_positive_and_negative_support": 20,
+    "per_class": {
+      "NORM": {
+        "auroc": 0.9367273783068489,
+        "auprc": 0.9055226919325734,
+        "f1": 0.8335146898803046,
+        "precision": 0.8114406779661016,
+        "recall": 0.8568232662192393,
+        "sensitivity": 0.8568232662192393,
+        "specificity": 0.8519134775374376,
+        "support": 447,
+        "confusion_matrix": [
+          [
+            512,
+            89
+          ],
+          [
+            64,
+            383
+          ]
+        ],
+        "eligible": true
+      },
+      "MI": {
+        "auroc": 0.9085017525542546,
+        "auprc": 0.7841262609918428,
+        "f1": 0.6907630522088354,
+        "precision": 0.7020408163265306,
+        "recall": 0.6798418972332015,
+        "sensitivity": 0.6798418972332015,
+        "specificity": 0.9081761006289308,
+        "support": 253,
+        "confusion_matrix": [
+          [
+            722,
+            73
+          ],
+          [
+            81,
+            172
+          ]
+        ],
+        "eligible": true
+      },
+      "STTC": {
+        "auroc": 0.910936254258172,
+        "auprc": 0.7978188832900192,
+        "f1": 0.7419898819561551,
+        "precision": 0.7308970099667774,
+        "recall": 0.7534246575342466,
+        "sensitivity": 0.7534246575342466,
+        "specificity": 0.8928571428571429,
+        "support": 292,
+        "confusion_matrix": [
+          [
+            675,
+            81
+          ],
+          [
+            72,
+            220
+          ]
+        ],
+        "eligible": true
+      },
+      "CD": {
+        "auroc": 0.905129159136813,
+        "auprc": 0.8205715568579918,
+        "f1": 0.7412587412587412,
+        "precision": 0.7989949748743719,
+        "recall": 0.691304347826087,
+        "sensitivity": 0.691304347826087,
+        "specificity": 0.9511002444987775,
+        "support": 230,
+        "confusion_matrix": [
+          [
+            778,
+            40
+          ],
+          [
+            71,
+            159
+          ]
+        ],
+        "eligible": true
+      },
+      "HYP": {
+        "auroc": 0.9012456504826148,
+        "auprc": 0.6322281909316418,
+        "f1": 0.5608108108108109,
+        "precision": 0.4911242603550296,
+        "recall": 0.6535433070866141,
+        "sensitivity": 0.6535433070866141,
+        "specificity": 0.9066232356134636,
+        "support": 127,
+        "confusion_matrix": [
+          [
+            835,
+            86
+          ],
+          [
+            44,
+            83
+          ]
+        ],
+        "eligible": true
+      }
+    },
+    "eligible_classes": [
+      "NORM",
+      "MI",
+      "STTC",
+      "CD",
+      "HYP"
+    ],
+    "macro_auroc": 0.9125080389477407,
+    "macro_auprc": 0.7880535168008139,
+    "macro_f1": 0.7136674352229695
+  },
+  "sex_missing_other": {
+    "records": 0,
+    "positive_support": {
+      "NORM": 0,
+      "MI": 0,
+      "STTC": 0,
+      "CD": 0,
+      "HYP": 0
+    },
+    "min_positive_and_negative_support": 20,
+    "per_class": {},
+    "eligible_classes": [],
+    "macro_auroc": null,
+    "macro_auprc": null,
+    "macro_f1": null
+  },
+  "age_under40": {
+    "records": 284,
+    "positive_support": {
+      "NORM": 236,
+      "MI": 7,
+      "STTC": 20,
+      "CD": 37,
+      "HYP": 10
+    },
+    "min_positive_and_negative_support": 20,
+    "per_class": {
+      "NORM": {
+        "auroc": 0.8769862288135594,
+        "auprc": 0.9618445977413728,
+        "f1": 0.9316770186335404,
+        "precision": 0.9109311740890689,
+        "recall": 0.9533898305084746,
+        "sensitivity": 0.9533898305084746,
+        "specificity": 0.5416666666666666,
+        "support": 236,
+        "confusion_matrix": [
+          [
+            26,
+            22
+          ],
+          [
+            11,
+            225
+          ]
+        ],
+        "eligible": true
+      },
+      "MI": {
+        "auroc": null,
+        "auprc": null,
+        "f1": null,
+        "precision": null,
+        "recall": null,
+        "sensitivity": null,
+        "specificity": null,
+        "support": 7,
+        "confusion_matrix": [
+          [
+            277,
+            0
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "eligible": false
+      },
+      "STTC": {
+        "auroc": 0.9317234848484849,
+        "auprc": 0.7058852016743586,
+        "f1": 0.6486486486486487,
+        "precision": 0.7058823529411765,
+        "recall": 0.6,
+        "sensitivity": 0.6,
+        "specificity": 0.9810606060606061,
+        "support": 20,
+        "confusion_matrix": [
+          [
+            259,
+            5
+          ],
+          [
+            8,
+            12
+          ]
+        ],
+        "eligible": true
+      },
+      "CD": {
+        "auroc": 0.8602691760586497,
+        "auprc": 0.703422728795804,
+        "f1": 0.6,
+        "precision": 0.782608695652174,
+        "recall": 0.4864864864864865,
+        "sensitivity": 0.4864864864864865,
+        "specificity": 0.979757085020243,
+        "support": 37,
+        "confusion_matrix": [
+          [
+            242,
+            5
+          ],
+          [
+            19,
+            18
+          ]
+        ],
+        "eligible": true
+      },
+      "HYP": {
+        "auroc": null,
+        "auprc": null,
+        "f1": null,
+        "precision": null,
+        "recall": null,
+        "sensitivity": null,
+        "specificity": null,
+        "support": 10,
+        "confusion_matrix": [
+          [
+            271,
+            3
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "eligible": false
+      }
+    },
+    "eligible_classes": [
+      "NORM",
+      "STTC",
+      "CD"
+    ],
+    "macro_auroc": 0.8896596299068981,
+    "macro_auprc": 0.7903841760705118,
+    "macro_f1": 0.7267752224273963
+  },
+  "age40_59": {
+    "records": 639,
+    "positive_support": {
+      "NORM": 388,
+      "MI": 113,
+      "STTC": 98,
+      "CD": 104,
+      "HYP": 43
+    },
+    "min_positive_and_negative_support": 20,
+    "per_class": {
+      "NORM": {
+        "auroc": 0.9143939705097137,
+        "auprc": 0.9331413069239483,
+        "f1": 0.8871989860583016,
+        "precision": 0.8728179551122195,
+        "recall": 0.9020618556701031,
+        "sensitivity": 0.9020618556701031,
+        "specificity": 0.796812749003984,
+        "support": 388,
+        "confusion_matrix": [
+          [
+            200,
+            51
+          ],
+          [
+            38,
+            350
+          ]
+        ],
+        "eligible": true
+      },
+      "MI": {
+        "auroc": 0.9349069618762409,
+        "auprc": 0.8124558848894525,
+        "f1": 0.7323943661971831,
+        "precision": 0.78,
+        "recall": 0.6902654867256637,
+        "sensitivity": 0.6902654867256637,
+        "specificity": 0.9581749049429658,
+        "support": 113,
+        "confusion_matrix": [
+          [
+            504,
+            22
+          ],
+          [
+            35,
+            78
+          ]
+        ],
+        "eligible": true
+      },
+      "STTC": {
+        "auroc": 0.9355879135387981,
+        "auprc": 0.774147507343318,
+        "f1": 0.743455497382199,
+        "precision": 0.7634408602150538,
+        "recall": 0.7244897959183674,
+        "sensitivity": 0.7244897959183674,
+        "specificity": 0.9593345656192237,
+        "support": 98,
+        "confusion_matrix": [
+          [
+            519,
+            22
+          ],
+          [
+            27,
+            71
+          ]
+        ],
+        "eligible": true
+      },
+      "CD": {
+        "auroc": 0.907081236520489,
+        "auprc": 0.7880748640670299,
+        "f1": 0.6984126984126984,
+        "precision": 0.7764705882352941,
+        "recall": 0.6346153846153846,
+        "sensitivity": 0.6346153846153846,
+        "specificity": 0.9644859813084112,
+        "support": 104,
+        "confusion_matrix": [
+          [
+            516,
+            19
+          ],
+          [
+            38,
+            66
+          ]
+        ],
+        "eligible": true
+      },
+      "HYP": {
+        "auroc": 0.8935149055720306,
+        "auprc": 0.5004781491867023,
+        "f1": 0.5393258426966292,
+        "precision": 0.5217391304347826,
+        "recall": 0.5581395348837209,
+        "sensitivity": 0.5581395348837209,
+        "specificity": 0.9630872483221476,
+        "support": 43,
+        "confusion_matrix": [
+          [
+            574,
+            22
+          ],
+          [
+            19,
+            24
+          ]
+        ],
+        "eligible": true
+      }
+    },
+    "eligible_classes": [
+      "NORM",
+      "MI",
+      "STTC",
+      "CD",
+      "HYP"
+    ],
+    "macro_auroc": 0.9170969976034545,
+    "macro_auprc": 0.7616595424820902,
+    "macro_f1": 0.7201574781494023
+  },
+  "age60_79": {
+    "records": 914,
+    "positive_support": {
+      "NORM": 318,
+      "MI": 279,
+      "STTC": 260,
+      "CD": 220,
+      "HYP": 149
+    },
+    "min_positive_and_negative_support": 20,
+    "per_class": {
+      "NORM": {
+        "auroc": 0.9415759149043941,
+        "auprc": 0.8838767371373003,
+        "f1": 0.795144157814871,
+        "precision": 0.7683284457478006,
+        "recall": 0.8238993710691824,
+        "sensitivity": 0.8238993710691824,
+        "specificity": 0.8674496644295302,
+        "support": 318,
+        "confusion_matrix": [
+          [
+            517,
+            79
+          ],
+          [
+            56,
+            262
+          ]
+        ],
+        "eligible": true
+      },
+      "MI": {
+        "auroc": 0.8925803629385036,
+        "auprc": 0.8105073749501736,
+        "f1": 0.7014388489208633,
+        "precision": 0.703971119133574,
+        "recall": 0.6989247311827957,
+        "sensitivity": 0.6989247311827957,
+        "specificity": 0.8708661417322835,
+        "support": 279,
+        "confusion_matrix": [
+          [
+            553,
+            82
+          ],
+          [
+            84,
+            195
+          ]
+        ],
+        "eligible": true
+      },
+      "STTC": {
+        "auroc": 0.9244236650199953,
+        "auprc": 0.8234974400685328,
+        "f1": 0.7706766917293233,
+        "precision": 0.7536764705882353,
+        "recall": 0.7884615384615384,
+        "sensitivity": 0.7884615384615384,
+        "specificity": 0.8975535168195719,
+        "support": 260,
+        "confusion_matrix": [
+          [
+            587,
+            67
+          ],
+          [
+            55,
+            205
+          ]
+        ],
+        "eligible": true
+      },
+      "CD": {
+        "auroc": 0.920146712077548,
+        "auprc": 0.8496015508918814,
+        "f1": 0.7481662591687042,
+        "precision": 0.8095238095238095,
+        "recall": 0.6954545454545454,
+        "sensitivity": 0.6954545454545454,
+        "specificity": 0.9481268011527377,
+        "support": 220,
+        "confusion_matrix": [
+          [
+            658,
+            36
+          ],
+          [
+            67,
+            153
+          ]
+        ],
+        "eligible": true
+      },
+      "HYP": {
+        "auroc": 0.9012150721586174,
+        "auprc": 0.7130713898631218,
+        "f1": 0.636085626911315,
+        "precision": 0.5842696629213483,
+        "recall": 0.697986577181208,
+        "sensitivity": 0.697986577181208,
+        "specificity": 0.9032679738562092,
+        "support": 149,
+        "confusion_matrix": [
+          [
+            691,
+            74
+          ],
+          [
+            45,
+            104
+          ]
+        ],
+        "eligible": true
+      }
+    },
+    "eligible_classes": [
+      "NORM",
+      "MI",
+      "STTC",
+      "CD",
+      "HYP"
+    ],
+    "macro_auroc": 0.9159883454198117,
+    "macro_auprc": 0.816110898582202,
+    "macro_f1": 0.7303023169090153
+  },
+  "age80_89": {
+    "records": 289,
+    "positive_support": {
+      "NORM": 21,
+      "MI": 136,
+      "STTC": 124,
+      "CD": 119,
+      "HYP": 55
+    },
+    "min_positive_and_negative_support": 20,
+    "per_class": {
+      "NORM": {
+        "auroc": 0.9017412935323382,
+        "auprc": 0.5185209020098811,
+        "f1": 0.5384615384615384,
+        "precision": 0.45161290322580644,
+        "recall": 0.6666666666666666,
+        "sensitivity": 0.6666666666666666,
+        "specificity": 0.9365671641791045,
+        "support": 21,
+        "confusion_matrix": [
+          [
+            251,
+            17
+          ],
+          [
+            7,
+            14
+          ]
+        ],
+        "eligible": true
+      },
+      "MI": {
+        "auroc": 0.8681036139946174,
+        "auprc": 0.851666479153925,
+        "f1": 0.7686832740213523,
+        "precision": 0.7448275862068966,
+        "recall": 0.7941176470588235,
+        "sensitivity": 0.7941176470588235,
+        "specificity": 0.7581699346405228,
+        "support": 136,
+        "confusion_matrix": [
+          [
+            116,
+            37
+          ],
+          [
+            28,
+            108
+          ]
+        ],
+        "eligible": true
+      },
+      "STTC": {
+        "auroc": 0.8667399804496579,
+        "auprc": 0.8182015870740892,
+        "f1": 0.7569721115537849,
+        "precision": 0.7480314960629921,
+        "recall": 0.7661290322580645,
+        "sensitivity": 0.7661290322580645,
+        "specificity": 0.806060606060606,
+        "support": 124,
+        "confusion_matrix": [
+          [
+            133,
+            32
+          ],
+          [
+            29,
+            95
+          ]
+        ],
+        "eligible": true
+      },
+      "CD": {
+        "auroc": 0.9189322787938705,
+        "auprc": 0.9018862953634943,
+        "f1": 0.8284518828451883,
+        "precision": 0.825,
+        "recall": 0.8319327731092437,
+        "sensitivity": 0.8319327731092437,
+        "specificity": 0.8764705882352941,
+        "support": 119,
+        "confusion_matrix": [
+          [
+            149,
+            21
+          ],
+          [
+            20,
+            99
+          ]
+        ],
+        "eligible": true
+      },
+      "HYP": {
+        "auroc": 0.8376845376845378,
+        "auprc": 0.6321131622938732,
+        "f1": 0.5454545454545454,
+        "precision": 0.4675324675324675,
+        "recall": 0.6545454545454545,
+        "sensitivity": 0.6545454545454545,
+        "specificity": 0.8247863247863247,
+        "support": 55,
+        "confusion_matrix": [
+          [
+            193,
+            41
+          ],
+          [
+            19,
+            36
+          ]
+        ],
+        "eligible": true
+      }
+    },
+    "eligible_classes": [
+      "NORM",
+      "MI",
+      "STTC",
+      "CD",
+      "HYP"
+    ],
+    "macro_auroc": 0.8786403408910044,
+    "macro_auprc": 0.7444776851790526,
+    "macro_f1": 0.6876046704672819
+  },
+  "age_over89_deidentified": {
+    "records": 32,
+    "positive_support": {
+      "NORM": 0,
+      "MI": 15,
+      "STTC": 19,
+      "CD": 16,
+      "HYP": 5
+    },
+    "min_positive_and_negative_support": 20,
+    "per_class": {
+      "NORM": {
+        "auroc": null,
+        "auprc": null,
+        "f1": null,
+        "precision": null,
+        "recall": null,
+        "sensitivity": null,
+        "specificity": null,
+        "support": 0,
+        "confusion_matrix": [
+          [
+            32,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "eligible": false
+      },
+      "MI": {
+        "auroc": null,
+        "auprc": null,
+        "f1": null,
+        "precision": null,
+        "recall": null,
+        "sensitivity": null,
+        "specificity": null,
+        "support": 15,
+        "confusion_matrix": [
+          [
+            13,
+            4
+          ],
+          [
+            2,
+            13
+          ]
+        ],
+        "eligible": false
+      },
+      "STTC": {
+        "auroc": null,
+        "auprc": null,
+        "f1": null,
+        "precision": null,
+        "recall": null,
+        "sensitivity": null,
+        "specificity": null,
+        "support": 19,
+        "confusion_matrix": [
+          [
+            11,
+            2
+          ],
+          [
+            3,
+            16
+          ]
+        ],
+        "eligible": false
+      },
+      "CD": {
+        "auroc": null,
+        "auprc": null,
+        "f1": null,
+        "precision": null,
+        "recall": null,
+        "sensitivity": null,
+        "specificity": null,
+        "support": 16,
+        "confusion_matrix": [
+          [
+            14,
+            2
+          ],
+          [
+            1,
+            15
+          ]
+        ],
+        "eligible": false
+      },
+      "HYP": {
+        "auroc": null,
+        "auprc": null,
+        "f1": null,
+        "precision": null,
+        "recall": null,
+        "sensitivity": null,
+        "specificity": null,
+        "support": 5,
+        "confusion_matrix": [
+          [
+            20,
+            7
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "eligible": false
+      }
+    },
+    "eligible_classes": [],
+    "macro_auroc": null,
+    "macro_auprc": null,
+    "macro_f1": null
+  },
+  "age_missing": {
+    "records": 0,
+    "positive_support": {
+      "NORM": 0,
+      "MI": 0,
+      "STTC": 0,
+      "CD": 0,
+      "HYP": 0
+    },
+    "min_positive_and_negative_support": 20,
+    "per_class": {},
+    "eligible_classes": [],
+    "macro_auroc": null,
+    "macro_auprc": null,
+    "macro_f1": null
+  }
+}

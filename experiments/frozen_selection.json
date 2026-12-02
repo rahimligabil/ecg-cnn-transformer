@@ -1,0 +1,30 @@
+{
+  "frozen_utc": "2026-12-02T18:56:16.519145+00:00",
+  "selected_candidate": "c04_augmentation",
+  "validation_macro_auroc": 0.9292999038051588,
+  "criterion": "Predeclared highest validation macro-AUROC; no test outcomes used",
+  "specification_sha256": "f47efb16f23f5d7a4fd950f16034cab58a1864a9fc6181a5992341935c80a20b",
+  "comparison_sha256": "7d2f4bce752b9e105b3e0a82546de0ab6aa3f49283edcdaeacff2a0bd00f6091",
+  "frozen_config_sha256": "34a5111bcb5bd3fb722651f2e2790db8fd28dae60690cb8e57f003fd64fdd325",
+  "test_protocol": "Follow-up evaluation on previously observed official fold 10; not a fresh confirmatory study",
+  "representative_seed": 42,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "evaluation_source_sha256": {
+    "src/evaluate.py": "4b944ee6e459e9f489f9dc26af00aa6b5b16a3e4528ad4249fd2b491ef29c33e",
+    "src/inference.py": "4f28f8bb270827fde44266c831d7ac12f27d01ea63e6b77240812fbec24a2d93",
+    "scripts/refine_experiments.py": "9dedc9dd0e3f891e67bddae94d5c4e5eb9c32ba502ad75d16425eb5e40559ffc"
+  },
+  "core_source_sha256": {
+    "src/train.py": "8f17506d52e5ccb278cd9e56cc22ee50f66d99667af11da633272eb319e7c250",
+    "src/model.py": "106570563b03e57a599b2f4981a7690f962cdea1527ee3d38c0daaf8abb619bd",
+    "src/augmentation.py": "3da337a2ad53983a179a093486c46c820a993b44024cb66327865c4c32244a61",
+    "src/preprocessing.py": "995364c2301a6a69dad1d6df69dc3f2840dea71cbc116792028bc2a277825c49",
+    "src/dataset.py": "63be1907fe6e741df6417c3f36933b944b7b8459161a6414e046e1845bd70be7",
+    "src/metrics.py": "339fba540b41591b24eba9d71472664228fadba18ac2b4dbce2cf6d0f1e5bed6",
+    "src/utils.py": "95d22622fc605d3cef9287f30afa94042d62812938319e58b0d364ba3e13d05d"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "source_records": 21799,
+  "source_patients": 18869,
+  "retained_records": 21388,
+  "retained_patients": 18617,
+  "excluded_records": 411,
+  "exclusion_reasons": {
+    "no_diagnostic_superclass": 411
+  },
+  "classes": [
+    "NORM",
+    "MI",
+    "STTC",
+    "CD",
+    "HYP"
+  ],
+  "class_counts": {
+    "NORM": 9514,
+    "MI": 5469,
+    "STTC": 5235,
+    "CD": 4898,
+    "HYP": 2649
+  },
+  "patient_overlap": 0,
+  "splits": {
+    "train": {
+      "records": 17084,
+      "patients": 14823,
+      "class_counts": {
+        "NORM": 7596,
+        "MI": 4379,
+        "STTC": 4186,
+        "CD": 3907,
+        "HYP": 2119
+      }
+    },
+    "validation": {
+      "records": 2146,
+      "patients": 1917,
+      "class_counts": {
+        "NORM": 955,
+        "MI": 540,
+        "STTC": 528,
+        "CD": 495,
+        "HYP": 268
+      }
+    },
+    "test": {
+      "records": 2158,
+      "patients": 1877,
+      "class_counts": {
+        "NORM": 963,
+        "MI": 550,
+        "STTC": 521,
+        "CD": 496,
+        "HYP": 262
+      }
+    }
+  },
+  "patients_without_retained_records": 252
+}

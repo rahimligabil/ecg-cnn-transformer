@@ -1,0 +1,480 @@
+{
+  "checkpoint_epoch": 14,
+  "checkpoint_sha256": "a6de15c1a8a3ca3608c0bd175c7609b3a72fba20780f19b2d24468d361d81725",
+  "evaluated_utc": "2026-12-02T19:04:41.051178+00:00",
+  "study_scope": "follow-up on previously observed fold 10",
+  "label_order": [
+    "NORM",
+    "MI",
+    "STTC",
+    "CD",
+    "HYP"
+  ],
+  "thresholds": [
+    0.571049153804779,
+    0.6397360563278198,
+    0.8505927920341492,
+    0.7772998809814453,
+    0.7654179930686951
+  ],
+  "validation_default": {
+    "records": 2146,
+    "per_class": {
+      "NORM": {
+        "auroc": 0.9462192446841715,
+        "auprc": 0.9296908094220218,
+        "f1": 0.8601931875953228,
+        "precision": 0.8359683794466403,
+        "recall": 0.8858638743455497,
+        "sensitivity": 0.8858638743455497,
+        "specificity": 0.8606213266162889,
+        "support": 955,
+        "confusion_matrix": [
+          [
+            1025,
+            166
+          ],
+          [
+            109,
+            846
+          ]
+        ]
+      },
+      "MI": {
+        "auroc": 0.9247128822471288,
+        "auprc": 0.8233758904162254,
+        "f1": 0.7472150814053128,
+        "precision": 0.6953748006379585,
+        "recall": 0.8074074074074075,
+        "sensitivity": 0.8074074074074075,
+        "specificity": 0.8810709838107098,
+        "support": 540,
+        "confusion_matrix": [
+          [
+            1415,
+            191
+          ],
+          [
+            104,
+            436
+          ]
+        ]
+      },
+      "STTC": {
+        "auroc": 0.9285792879349739,
+        "auprc": 0.7972145349970928,
+        "f1": 0.7103905674281503,
+        "precision": 0.5814234016887817,
+        "recall": 0.9128787878787878,
+        "sensitivity": 0.9128787878787878,
+        "specificity": 0.7855377008652658,
+        "support": 528,
+        "confusion_matrix": [
+          [
+            1271,
+            347
+          ],
+          [
+            46,
+            482
+          ]
+        ]
+      },
+      "CD": {
+        "auroc": 0.9344792565265008,
+        "auprc": 0.8681282396559766,
+        "f1": 0.7566574839302111,
+        "precision": 0.6936026936026936,
+        "recall": 0.8323232323232324,
+        "sensitivity": 0.8323232323232324,
+        "specificity": 0.889763779527559,
+        "support": 495,
+        "confusion_matrix": [
+          [
+            1469,
+            182
+          ],
+          [
+            83,
+            412
+          ]
+        ]
+      },
+      "HYP": {
+        "auroc": 0.9092794811883077,
+        "auprc": 0.6497415370919939,
+        "f1": 0.581081081081081,
+        "precision": 0.4555084745762712,
+        "recall": 0.8022388059701493,
+        "sensitivity": 0.8022388059701493,
+        "specificity": 0.8631522896698616,
+        "support": 268,
+        "confusion_matrix": [
+          [
+            1621,
+            257
+          ],
+          [
+            53,
+            215
+          ]
+        ]
+      }
+    },
+    "undefined_policy": "null for undefined rates; macro averages use defined classes",
+    "macro_auroc": 0.9286540305162166,
+    "macro_auprc": 0.8136302023166622,
+    "macro_f1": 0.7311074802880155,
+    "macro_precision": 0.6523755499904691,
+    "macro_recall": 0.8481424215850254,
+    "macro_sensitivity": 0.8481424215850254,
+    "macro_specificity": 0.856029216097937,
+    "micro_auroc": 0.9330641572847695,
+    "micro_f1": 0.7566455696202532
+  },
+  "validation_selected": {
+    "records": 2146,
+    "per_class": {
+      "NORM": {
+        "auroc": 0.9462192446841715,
+        "auprc": 0.9296908094220218,
+        "f1": 0.8670103092783505,
+        "precision": 0.8538071065989847,
+        "recall": 0.8806282722513089,
+        "sensitivity": 0.8806282722513089,
+        "specificity": 0.8790931989924433,
+        "support": 955,
+        "confusion_matrix": [
+          [
+            1047,
+            144
+          ],
+          [
+            114,
+            841
+          ]
+        ]
+      },
+      "MI": {
+        "auroc": 0.9247128822471288,
+        "auprc": 0.8233758904162254,
+        "f1": 0.758494031221304,
+        "precision": 0.7522768670309654,
+        "recall": 0.7648148148148148,
+        "sensitivity": 0.7648148148148148,
+        "specificity": 0.9153175591531756,
+        "support": 540,
+        "confusion_matrix": [
+          [
+            1470,
+            136
+          ],
+          [
+            127,
+            413
+          ]
+        ]
+      },
+      "STTC": {
+        "auroc": 0.9285792879349739,
+        "auprc": 0.7972145349970928,
+        "f1": 0.7560521415270018,
+        "precision": 0.7435897435897436,
+        "recall": 0.7689393939393939,
+        "sensitivity": 0.7689393939393939,
+        "specificity": 0.9134734239802225,
+        "support": 528,
+        "confusion_matrix": [
+          [
+            1478,
+            140
+          ],
+          [
+            122,
+            406
+          ]
+        ]
+      },
+      "CD": {
+        "auroc": 0.9344792565265008,
+        "auprc": 0.8681282396559766,
+        "f1": 0.7828810020876826,
+        "precision": 0.8099352051835853,
+        "recall": 0.7575757575757576,
+        "sensitivity": 0.7575757575757576,
+        "specificity": 0.9466989703210176,
+        "support": 495,
+        "confusion_matrix": [
+          [
+            1563,
+            88
+          ],
+          [
+            120,
+            375
+          ]
+        ]
+      },
+      "HYP": {
+        "auroc": 0.9092794811883077,
+        "auprc": 0.6497415370919939,
+        "f1": 0.6161449752883031,
+        "precision": 0.551622418879056,
+        "recall": 0.6977611940298507,
+        "sensitivity": 0.6977611940298507,
+        "specificity": 0.919062832800852,
+        "support": 268,
+        "confusion_matrix": [
+          [
+            1726,
+            152
+          ],
+          [
+            81,
+            187
+          ]
+        ]
+      }
+    },
+    "undefined_policy": "null for undefined rates; macro averages use defined classes",
+    "macro_auroc": 0.9286540305162166,
+    "macro_auprc": 0.8136302023166622,
+    "macro_f1": 0.7561164918805285,
+    "macro_precision": 0.7422462682564669,
+    "macro_recall": 0.7739438865222252,
+    "macro_sensitivity": 0.7739438865222252,
+    "macro_specificity": 0.9147291970495421,
+    "micro_auroc": 0.9330641572847695,
+    "micro_f1": 0.7840508115737473
+  },
+  "test_default": {
+    "records": 2158,
+    "per_class": {
+      "NORM": {
+        "auroc": 0.9454850384737375,
+        "auprc": 0.9227051497920951,
+        "f1": 0.8574247656635422,
+        "precision": 0.8167293233082706,
+        "recall": 0.9023883696780893,
+        "sensitivity": 0.9023883696780893,
+        "specificity": 0.8368200836820083,
+        "support": 963,
+        "confusion_matrix": [
+          [
+            1000,
+            195
+          ],
+          [
+            94,
+            869
+          ]
+        ]
+      },
+      "MI": {
+        "auroc": 0.9220703301673451,
+        "auprc": 0.8221212641374709,
+        "f1": 0.7365728900255755,
+        "precision": 0.6934189406099518,
+        "recall": 0.7854545454545454,
+        "sensitivity": 0.7854545454545454,
+        "specificity": 0.8812189054726368,
+        "support": 550,
+        "confusion_matrix": [
+          [
+            1417,
+            191
+          ],
+          [
+            118,
+            432
+          ]
+        ]
+      },
+      "STTC": {
+        "auroc": 0.9300796011617151,
+        "auprc": 0.8088319082312488,
+        "f1": 0.7161438408569243,
+        "precision": 0.5954198473282443,
+        "recall": 0.8982725527831094,
+        "sensitivity": 0.8982725527831094,
+        "specificity": 0.805742211362248,
+        "support": 521,
+        "confusion_matrix": [
+          [
+            1319,
+            318
+          ],
+          [
+            53,
+            468
+          ]
+        ]
+      },
+      "CD": {
+        "auroc": 0.9196520418462016,
+        "auprc": 0.8463852666680516,
+        "f1": 0.7408759124087592,
+        "precision": 0.6766666666666666,
+        "recall": 0.8185483870967742,
+        "sensitivity": 0.8185483870967742,
+        "specificity": 0.8832731648616126,
+        "support": 496,
+        "confusion_matrix": [
+          [
+            1468,
+            194
+          ],
+          [
+            90,
+            406
+          ]
+        ]
+      },
+      "HYP": {
+        "auroc": 0.9046959045962574,
+        "auprc": 0.6477905145342941,
+        "f1": 0.553306342780027,
+        "precision": 0.4279749478079332,
+        "recall": 0.7824427480916031,
+        "sensitivity": 0.7824427480916031,
+        "specificity": 0.8554852320675106,
+        "support": 262,
+        "confusion_matrix": [
+          [
+            1622,
+            274
+          ],
+          [
+            57,
+            205
+          ]
+        ]
+      }
+    },
+    "undefined_policy": "null for undefined rates; macro averages use defined classes",
+    "macro_auroc": 0.9243965832490513,
+    "macro_auprc": 0.8095668206726321,
+    "macro_f1": 0.7208647503469656,
+    "macro_precision": 0.6420419451442133,
+    "macro_recall": 0.8374213206208244,
+    "macro_sensitivity": 0.8374213206208244,
+    "macro_specificity": 0.8525079194892033,
+    "micro_auroc": 0.9310716826771163,
+    "micro_f1": 0.7503152585119798
+  },
+  "test_selected": {
+    "records": 2158,
+    "per_class": {
+      "NORM": {
+        "auroc": 0.9454850384737375,
+        "auprc": 0.9227051497920951,
+        "f1": 0.8582955118507312,
+        "precision": 0.8343137254901961,
+        "recall": 0.8836967808930426,
+        "sensitivity": 0.8836967808930426,
+        "specificity": 0.8585774058577406,
+        "support": 963,
+        "confusion_matrix": [
+          [
+            1026,
+            169
+          ],
+          [
+            112,
+            851
+          ]
+        ]
+      },
+      "MI": {
+        "auroc": 0.9220703301673451,
+        "auprc": 0.8221212641374709,
+        "f1": 0.7271062271062271,
+        "precision": 0.7324723247232472,
+        "recall": 0.7218181818181818,
+        "sensitivity": 0.7218181818181818,
+        "specificity": 0.9098258706467661,
+        "support": 550,
+        "confusion_matrix": [
+          [
+            1463,
+            145
+          ],
+          [
+            153,
+            397
+          ]
+        ]
+      },
+      "STTC": {
+        "auroc": 0.9300796011617151,
+        "auprc": 0.8088319082312488,
+        "f1": 0.7614503816793893,
+        "precision": 0.7571157495256167,
+        "recall": 0.7658349328214972,
+        "sensitivity": 0.7658349328214972,
+        "specificity": 0.921808185705559,
+        "support": 521,
+        "confusion_matrix": [
+          [
+            1509,
+            128
+          ],
+          [
+            122,
+            399
+          ]
+        ]
+      },
+      "CD": {
+        "auroc": 0.9196520418462016,
+        "auprc": 0.8463852666680516,
+        "f1": 0.7548387096774194,
+        "precision": 0.8087557603686636,
+        "recall": 0.7076612903225806,
+        "sensitivity": 0.7076612903225806,
+        "specificity": 0.9500601684717208,
+        "support": 496,
+        "confusion_matrix": [
+          [
+            1579,
+            83
+          ],
+          [
+            145,
+            351
+          ]
+        ]
+      },
+      "HYP": {
+        "auroc": 0.9046959045962574,
+        "auprc": 0.6477905145342941,
+        "f1": 0.5969125214408233,
+        "precision": 0.5420560747663551,
+        "recall": 0.6641221374045801,
+        "sensitivity": 0.6641221374045801,
+        "specificity": 0.9224683544303798,
+        "support": 262,
+        "confusion_matrix": [
+          [
+            1749,
+            147
+          ],
+          [
+            88,
+            174
+          ]
+        ]
+      }
+    },
+    "undefined_policy": "null for undefined rates; macro averages use defined classes",
+    "macro_auroc": 0.9243965832490513,
+    "macro_auprc": 0.8095668206726321,
+    "macro_f1": 0.739720670350918,
+    "macro_precision": 0.7349427269748158,
+    "macro_recall": 0.7486266646519765,
+    "macro_sensitivity": 0.7486266646519765,
+    "macro_specificity": 0.9125479970224332,
+    "micro_auroc": 0.9310716826771163,
+    "micro_f1": 0.7707594038325053
+  }
+}

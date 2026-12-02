@@ -1,0 +1,32 @@
+{
+  "completed_epochs": 42,
+  "best_epoch": 22,
+  "best_validation_macro_auroc": 0.9232169152880992,
+  "training_seconds": 201.23314589995425,
+  "batch_size": 128,
+  "peak_gpu_allocated_bytes": 417981440,
+  "peak_gpu_reserved_bytes": 463470592,
+  "total_parameters": 635334,
+  "trainable_parameters": 635334,
+  "positive_weights": [
+    1.2490785121917725,
+    2.9013473987579346,
+    3.0812230110168457,
+    3.372664451599121,
+    7.062293529510498
+  ],
+  "optimizer_updates": 5627,
+  "attempted_updates": 5628,
+  "training_records_per_epoch": 17084,
+  "batches_per_epoch": 134,
+  "full_epoch_coverage_verified": true,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch_version": "2.7.1+cu128",
+  "cuda_runtime": "12.8",
+  "python": "3.12.10",
+  "ram_bytes": 16961626112,
+  "smoke_only": false,
+  "selection": "maximum validation macro-AUROC",
+  "status": "early_stopped",
+  "timing_scope": "Epoch loop with clean-train and validation evaluation, all checkpoints/history I/O; excludes setup/probe and final summary write"
+}

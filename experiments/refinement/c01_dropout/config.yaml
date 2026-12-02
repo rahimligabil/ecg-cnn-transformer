@@ -1,0 +1,52 @@
+seed: 42
+data_dir: data/ptb-xl
+cache_dir: data/cache
+output_dir: experiments/refinement/c01_dropout/results
+checkpoint_dir: checkpoints/refinement/c01_dropout
+preprocessing:
+  fs: 100
+  low_hz: 0.05
+  high_hz: 40.0
+  order: 2
+  enabled: true
+model:
+  in_channels: 12
+  channels:
+  - 32
+  - 64
+  - 128
+  kernel_size: 7
+  strides:
+  - 2
+  - 2
+  - 2
+  d_model: 128
+  nhead: 4
+  num_layers: 3
+  dim_feedforward: 256
+  dropout: 0.2
+  num_classes: 5
+  max_length: 1000
+training:
+  max_epochs: 100
+  patience: 20
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  batch_candidates:
+  - 128
+  memory_fraction: 0.65
+  gradient_clip: 1.0
+  positive_weights: true
+  num_workers: 0
+  scheduler_patience: 3
+augmentation:
+  enabled: false
+  probability: 0.5
+  scale_range:
+  - 0.95
+  - 1.05
+  max_shift_samples: 5
+  electrode_noise_std_mv: 0.005
+experiment:
+  id: c01_dropout
+  role: refinement

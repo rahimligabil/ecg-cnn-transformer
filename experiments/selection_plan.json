@@ -1,0 +1,64 @@
+{
+  "declared_utc": "2026-12-02T18:31:03.281715+00:00",
+  "selection_seed": 42,
+  "criterion": "highest validation macro-AUROC; exact ties: macro-AUPRC then identifier ascending",
+  "test_access": "No refinement candidate test predictions; follow-up test partition was observed previously",
+  "budget": "8 fixed configurations; 100 epochs/patience 20; no adaptive additional search",
+  "final_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "subgroup_rule": "AUROC/AP only with >=20 positives AND >=20 negatives; age <40,40-59,60-79,80+,>89 deidentified",
+  "representative_seed": 42,
+  "configurations": [
+    {
+      "id": "c00_extended",
+      "config": "experiments/refinement/c00_extended/config.yaml",
+      "rationale": "Original settings, extended budget",
+      "specification_sha256": "94a17763e64fc63f4ebf542781d637802f6993a5e087034cd41650dc074a218d"
+    },
+    {
+      "id": "c01_dropout",
+      "config": "experiments/refinement/c01_dropout/config.yaml",
+      "rationale": "Only dropout increased",
+      "specification_sha256": "4236c9c160af673dd1ab4c14cddcec337123a9532613b83a525b6891c1991e6f"
+    },
+    {
+      "id": "c02_decay",
+      "config": "experiments/refinement/c02_decay/config.yaml",
+      "rationale": "Only weight decay increased",
+      "specification_sha256": "c7c7497717c9d68f7b9d1d2fd1b7c99224703472823d54178dc61312e3c23a65"
+    },
+    {
+      "id": "c03_lr",
+      "config": "experiments/refinement/c03_lr/config.yaml",
+      "rationale": "Only initial learning rate reduced",
+      "specification_sha256": "a56b87483b5269b5f53e42162ec75881a8885b35f58cabb0cc0ed5317a52307a"
+    },
+    {
+      "id": "c04_augmentation",
+      "config": "experiments/refinement/c04_augmentation/config.yaml",
+      "rationale": "Only conservative signal augmentation enabled",
+      "specification_sha256": "f47efb16f23f5d7a4fd950f16034cab58a1864a9fc6181a5992341935c80a20b"
+    },
+    {
+      "id": "c05_combined_aug",
+      "config": "experiments/refinement/c05_combined_aug/config.yaml",
+      "rationale": "Combined regularization, LR and augmentation",
+      "specification_sha256": "cb084af4c9048a0648cbb4f8e234714f13267b32c5cffb68173fabf4719244fb"
+    },
+    {
+      "id": "c06_unweighted",
+      "config": "experiments/refinement/c06_unweighted/config.yaml",
+      "rationale": "Only positive BCE weighting removed",
+      "specification_sha256": "3482dc1bbcdcafb99284a1c65c953a0aaf4ba2472bb90f327ff69beb1a58ab4e"
+    },
+    {
+      "id": "c07_combined_clean",
+      "config": "experiments/refinement/c07_combined_clean/config.yaml",
+      "rationale": "Matched combined configuration without augmentation",
+      "specification_sha256": "320ea0a93e3893fec3cacd8d6ee5c4a49ffc8cf3cb8451992c2c49f5f0c9f870"
+    }
+  ]
+}

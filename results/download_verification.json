@@ -1,0 +1,8 @@
+{
+  "version": "1.0.3",
+  "metadata_records": 21799,
+  "verified_files": 43601,
+  "waveform_files": 43598,
+  "source": "https://physionet.org/static/published-projects/ptb-xl/ptb-xl-a-large-publicly-available-electrocardiography-dataset-1.0.3.zip",
+  "integrity": "SHA256 passed"
+}

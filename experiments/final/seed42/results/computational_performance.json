@@ -1,0 +1,100 @@
+{
+  "completed_epochs": 34,
+  "best_epoch": 14,
+  "best_validation_macro_auroc": 0.9292999038051588,
+  "training_seconds": 168.42914329998894,
+  "batch_size": 128,
+  "peak_gpu_allocated_bytes": 434884608,
+  "peak_gpu_reserved_bytes": 476053504,
+  "total_parameters": 635334,
+  "trainable_parameters": 635334,
+  "positive_weights": [
+    1.2490785121917725,
+    2.9013473987579346,
+    3.0812230110168457,
+    3.372664451599121,
+    7.062293529510498
+  ],
+  "optimizer_updates": 4555,
+  "attempted_updates": 4556,
+  "training_records_per_epoch": 17084,
+  "batches_per_epoch": 134,
+  "full_epoch_coverage_verified": true,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch_version": "2.7.1+cu128",
+  "cuda_runtime": "12.8",
+  "python": "3.12.10",
+  "ram_bytes": 16961626112,
+  "smoke_only": false,
+  "selection": "maximum validation macro-AUROC",
+  "status": "early_stopped",
+  "timing_scope": "Epoch loop with clean-train and validation evaluation, all checkpoints/history I/O; excludes setup/probe and final summary write",
+  "checkpoint_bytes": 8236910,
+  "weight_tensor_bytes": 3058784,
+  "inference": [
+    {
+      "batch_size": 1,
+      "median_latency_ms": 2.933849988039583,
+      "p95_latency_ms": 3.4251100325491275,
+      "mean_latency_ms": 2.9667350032832474,
+      "records_per_second_at_median": 340.8490563855333
+    },
+    {
+      "batch_size": 128,
+      "median_latency_ms": 4.662299994379282,
+      "p95_latency_ms": 5.674959984025918,
+      "mean_latency_ms": 4.825362997944467,
+      "records_per_second_at_median": 27454.260805678026
+    }
+  ],
+  "precision": "CUDA autocast float16",
+  "warmup_iterations": 30,
+  "timed_iterations": 100,
+  "timing": "host wall clock with CUDA synchronization each iteration",
+  "preprocessing_included": false,
+  "input_device_transfer_included": false,
+  "end_to_end": {
+    "batch_size": 1,
+    "median_latency_ms": 5.590449989540502,
+    "p95_latency_ms": 6.652890020632185,
+    "warmup_iterations": 10,
+    "timed_iterations": 100,
+    "scope": "Warm-file WFDB read, CPU filtering/normalization, host-to-GPU transfer, model, sigmoid and CPU probabilities; model/checkpoint load excluded"
+  },
+  "architecture_cost": {
+    "input": [
+      12,
+      1000
+    ],
+    "cnn_stages": [
+      {
+        "output_channels": 32,
+        "output_steps": 500,
+        "macs": 5120000
+      },
+      {
+        "output_channels": 64,
+        "output_steps": 250,
+        "macs": 11264000
+      },
+      {
+        "output_channels": 128,
+        "output_steps": 125,
+        "macs": 22528000
+      }
+    ],
+    "projection_macs": 0,
+    "transformer_per_layer": {
+      "qkv_and_output_projection_macs": 8192000,
+      "attention_qk_av_macs": 4000000,
+      "feedforward_macs": 8192000
+    },
+    "transformer_layers": 3,
+    "attention_pool_macs": 32000,
+    "head_macs": 640,
+    "total_macs_per_record": 100096640,
+    "approximate_flops_per_record": 200193280,
+    "exclusions": "Elementwise activations, normalization, softmax, dropout, bias, preprocessing; MAC=2 FLOPs",
+    "attention_score_elements_per_layer_per_record": 62500
+  }
+}
