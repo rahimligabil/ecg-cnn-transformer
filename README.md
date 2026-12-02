@@ -2,7 +2,7 @@
 
 A lightweight PyTorch model for multi-label PTB-XL classification, with residual 1D convolutions, temporal self-attention and learned attention pooling. The pipeline includes signal processing, patient-disjoint training, controlled experiments, evaluation and inference.
 
-This independent implementation extends research initiated during a previous AI internship; the code and reported experiments were subsequently developed independently.
+This independent implementation extends research initiated during a  AI internship; the code and reported experiments were subsequently developed independently.
 
 ## Dataset
 
