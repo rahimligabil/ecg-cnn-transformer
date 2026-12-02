@@ -1,5 +1,6 @@
 .venv/
 .tmp/
+.private/
 data/
 checkpoints/
 __pycache__/
