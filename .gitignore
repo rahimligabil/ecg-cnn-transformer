@@ -1,8 +1,5 @@
 .venv/
 .tmp/
-.private/
-**/interview_preparation*.md
-**/cv_recommendations*.md
 data/
 checkpoints/
 __pycache__/
@@ -10,8 +7,6 @@ __pycache__/
 pytest-cache-files-*/
 *.docx
 .aws/
-.codex/
-.agents/
 *.pyc
 *.pt
 *.pth
